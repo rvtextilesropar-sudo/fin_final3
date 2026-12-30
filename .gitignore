@@ -1,0 +1,36 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+.env*
+!.env.example
+
+# Runtime & generated data (keep reusable copyright-free BGM & SFX libraries synced to GitHub)
+storage/*
+!storage/audio/
+storage/audio/*
+!storage/audio/bgm/
+!storage/audio/sfx/
+!storage/audio/bgm/**
+!storage/audio/sfx/**
+
+# Optional backup dumps / local TLS certs (keeps deployment/postgres/schema.sql tracked)
+*.dump
+*.sql.gz
+*.pem
+*.key
+*.crt
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# AI Studio unused chat attachment leftovers
+public/assets/aistudio/
+
